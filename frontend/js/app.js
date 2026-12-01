@@ -66,8 +66,8 @@ document.addEventListener("DOMContentLoaded", () => {
   // Make dashboard cards navigate to their corresponding sections.
   if (currentPage === "index.html") {
     const destinations = [
-      "student.html", "faculty.html", "department.html",
-      "timetable.html", "notices.html"
+      "html/student.html", "html/faculty.html", "html/department.html",
+      "html/timetable.html", "html/notices.html"
     ];
     document.querySelectorAll("main .card-container .card").forEach((card, index) => {
       if (destinations[index]) {
